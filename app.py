@@ -181,7 +181,7 @@ def image():
     return render_template(
         "index.html",
         reply=reply,
-        emotion="neutral"
+         
     )
 
 # ---------- EMOTION-ADAPTIVE RESPONSE ----------

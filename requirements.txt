@@ -4,3 +4,4 @@ openai
 groq
 SpeechRecognition
 werkzeug
+pytesseract
