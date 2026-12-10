@@ -7,7 +7,7 @@ import torch
 import numpy as np
 
 # 1. Model path (relative to project root)
-MODEL_PATH = "NisuBharti/my-emotion-model-10label"
+MODEL_PATH = "models/my_emotion_model_10label/my_emotion_model_10label" 
 THRESHOLD = 0.4
 
 # 2. 10-label list (must match training order)
