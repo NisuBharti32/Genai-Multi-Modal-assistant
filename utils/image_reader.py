@@ -94,3 +94,9 @@ in the image over this if they disagree):
         return response.choices[0].message.content.strip()
     except Exception as e:
         return f"Error analyzing image: {e}"
+
+
+
+    
+
+    
