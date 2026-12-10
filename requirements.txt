@@ -6,3 +6,5 @@ SpeechRecognition
 werkzeug
 pytesseract
 opencv-python-headless
+transformers
+torch
