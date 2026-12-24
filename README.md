@@ -108,16 +108,16 @@ Open the browser and go to:
 - **Emotion Visualization Dashboard:** Visualize detected emotions using charts and interactive indicators.
 - **AI Response Summarization:** Generate concise summaries of longer AI responses.
 - **Multi-Language Support:** Enable automatic language detection and multilingual interactions.
-- 
- ## System Architecture
+  
+ ## **System Architecture**
 
 ```mermaid
 flowchart TD
     User([User Input])
 
-    User --> Text[📝 Text Input]
-    User --> Voice[🎤 Voice Input]
-    User --> Image[🖼️ Image Input]
+    User --> Text[Text Input]
+    User --> Voice[Voice Input]
+    User --> Image[Image Input]
 
     %% TEXT PATH
     Text --> EmoT[RoBERTa Emotion Detection]
@@ -125,18 +125,18 @@ flowchart TD
     GPT_T --> RespT[AI Response]
 
     %% VOICE PATH
-    Voice --> STT[SpeechRecognition<br/>Speech to Text]
+    Voice --> STT[SpeechRecognition - Speech to Text]
     STT --> EmoV[RoBERTa Emotion Detection]
     EmoV --> GPT_V[GPT-OSS-120B]
     GPT_V --> RespV[AI Response]
-    RespV --> TextOutV([💬 Text Output])
-    RespV --> TTS[speechSynthesis]
-    TTS --> VoiceOut([🔊 Voice Output])
+    RespV --> TextOutV[Text Output]
+    RespV --> TTS[Speech Synthesis]
+    TTS --> VoiceOut[Voice Output]
 
     %% IMAGE PATH
-    Image --> CV[OpenCV<br/>Preprocessing]
+    Image --> CV[OpenCV Preprocessing]
     CV --> OCR[Tesseract OCR]
-    CV --> Qwen[Qwen 3.8 27B<br/>Vision Model]
+    CV --> Qwen[Qwen 3.8 27B Vision Model]
     OCR --> Qwen
     Qwen --> RespI[Image Analysis Response]
 
@@ -145,7 +145,9 @@ flowchart TD
     style Qwen fill:#E27D60,color:#fff
     style EmoT fill:#8E44AD,color:#fff
     style EmoV fill:#8E44AD,color:#fff
-    ```
+```
+
+--- 
 ## License
 
 This project is licensed under the MIT License.
